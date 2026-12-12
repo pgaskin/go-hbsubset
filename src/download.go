@@ -14,7 +14,7 @@ import (
 )
 
 func main() {
-	mustFetch("harfbuzz/harfbuzz", "35f656a1a2bab548ea7f54a6dd3fba2b09680d14", "harfbuzz")
+	mustFetch("harfbuzz/harfbuzz", "ed51d202cfd0c29372d3ee056eb0dc715688a410", "harfbuzz")
 }
 
 func mustFetch(repo, commit, dest string) {
