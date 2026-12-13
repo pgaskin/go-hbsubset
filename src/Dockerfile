@@ -1,10 +1,10 @@
 FROM golang:1.26-trixie AS base
 
 ARG WASI_SDK_VERSION=35
-ARG BINARYEN_VERSION=133
+ARG BINARYEN_VERSION=134.a
 
 ARG WASI_SDK_CHECKSUM=sha256:92848e3c1e3ba924d88489232ab916af7e7ff143ae9dd5f0e437ee0ba4e88d72
-ARG BINARYEN_CHECKSUM=sha256:2dc9c7813f5375db93d96ead4b78222fcc3e2677bbb832297af4797782a37489
+ARG BINARYEN_CHECKSUM=sha256:1d36402f83ccef82f7d53ed5cc4a1f55b73b4e9e141e469397cdcdc33d46f6dd
 
 ARG WASI_SDK_URL=https://github.com/WebAssembly/wasi-sdk/releases/download/wasi-sdk-${WASI_SDK_VERSION}/wasi-sdk-${WASI_SDK_VERSION}.0-x86_64-linux.tar.gz
 ARG BINARYEN_URL=https://github.com/WebAssembly/binaryen/releases/download/version_${BINARYEN_VERSION}/binaryen-version_${BINARYEN_VERSION}-x86_64-linux.tar.gz
